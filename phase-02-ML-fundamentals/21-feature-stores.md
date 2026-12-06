@@ -36,3 +36,5 @@ A gap this large is the lesson's opening pattern (the demo shows 0.948 offline a
 
 - The join (time travel). Is training reading values from after the label time? Re-run with a point-in-time join and see whether offline accuracy drops. A drop is the signature of a leak, and the audit is cheap.
 - Then the three skew comparisons, in sequence: online store vs. training join (is the system consistent?), fresh vs. training join (staleness?), and second code path vs. fresh compute (duplicated code and defaults?).
+
+****FEATURE-STORES***
